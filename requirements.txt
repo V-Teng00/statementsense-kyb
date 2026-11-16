@@ -1,0 +1,16 @@
+langgraph==1.2.22
+langchain-core==1.8.1
+langchain-anthropic==1.7.10
+langchain-google-genai==4.5.0
+# langchain-openai        # uncomment to use LLM_PROVIDER=openai
+fastapi==0.163.1
+uvicorn==0.54.0
+python-multipart==0.0.32
+pydantic==2.13.5
+pdfplumber==0.11.10
+pypdfium2==5.13.0
+pytesseract==0.3.13
+RapidFuzz==3.14.6
+python-dotenv==1.2.3
+pytest==9.1.1
+httpx==0.28.1
