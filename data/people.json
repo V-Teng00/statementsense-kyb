@@ -1,0 +1,128 @@
+[
+  {
+    "person_id": "P001",
+    "full_name": "Nur Aisyah binti Kamal",
+    "id_number": "860411-10-5642",
+    "date_of_birth": "1986-04-11",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P002",
+    "full_name": "Lee Kah Wai",
+    "id_number": "831102-14-5317",
+    "date_of_birth": "1983-11-02",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P003",
+    "full_name": "Rosli bin Hamzah",
+    "id_number": "710415-08-5531",
+    "date_of_birth": "1971-04-15",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P004",
+    "full_name": "Siti Mariam binti Yusof",
+    "id_number": "790723-08-5240",
+    "date_of_birth": "1979-07-23",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P005",
+    "full_name": "Teo Hui Min",
+    "id_number": "850217-10-5826",
+    "date_of_birth": "1985-02-17",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P006",
+    "full_name": "Ahmad Faizal bin Rahman",
+    "id_number": "880921-10-6127",
+    "date_of_birth": "1988-09-21",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P007",
+    "full_name": "Wong Mei Ling",
+    "id_number": "900130-07-5408",
+    "date_of_birth": "1990-01-30",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P008",
+    "full_name": "Wei Ming Tan",
+    "id_number": "790812-07-5221",
+    "date_of_birth": "1979-08-12",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P009",
+    "full_name": "Ong Swee Lan",
+    "id_number": "810506-07-5634",
+    "date_of_birth": "1981-05-06",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P010",
+    "full_name": "Kumaravel a/l Subramaniam",
+    "id_number": "750319-05-5113",
+    "date_of_birth": "1975-03-19",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P011",
+    "full_name": "Hazlina binti Ismail",
+    "id_number": "841208-05-5372",
+    "date_of_birth": "1984-12-08",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P012",
+    "full_name": "Lim Chee Keong",
+    "id_number": "901025-07-5917",
+    "date_of_birth": "1990-10-25",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P013",
+    "full_name": "Farid bin Osman",
+    "id_number": "870614-14-5589",
+    "date_of_birth": "1987-06-14",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P014",
+    "full_name": "Chan Yoke Peng",
+    "id_number": "890303-14-5206",
+    "date_of_birth": "1989-03-03",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P015",
+    "full_name": "Norhayati binti Abdullah",
+    "id_number": "800227-01-5728",
+    "date_of_birth": "1980-02-27",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P016",
+    "full_name": "Yap Kok Leong",
+    "id_number": "770909-01-5431",
+    "date_of_birth": "1977-09-09",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P017",
+    "full_name": "Chong Siew Ling",
+    "id_number": "741201-01-5682",
+    "date_of_birth": "1974-12-01",
+    "nationality": "Malaysian"
+  },
+  {
+    "person_id": "P018",
+    "full_name": "Raju Muthusamy",
+    "id_number": "820614-14-5873",
+    "date_of_birth": "1982-06-14",
+    "nationality": "Malaysian"
+  }
+]

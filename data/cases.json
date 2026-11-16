@@ -1,0 +1,220 @@
+[
+  {
+    "case_id": "C01",
+    "zip_file": "statements/C01.zip",
+    "expected_verdict": "CLEAR",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 63722.31,
+        "total_debits": 54419.98
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 82496.32,
+        "total_debits": 35673.56
+      },
+      {
+        "file_name": "statement-oct-2026.pdf",
+        "status": "failed"
+      }
+    ]
+  },
+  {
+    "case_id": "C02",
+    "zip_file": "statements/C02.zip",
+    "expected_verdict": "HIT",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 11623.94,
+        "total_debits": 39967.52
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 30998.68,
+        "total_debits": 27992.7
+      }
+    ]
+  },
+  {
+    "case_id": "C03",
+    "zip_file": "statements/C03.zip",
+    "expected_verdict": "HIT",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 58055.09,
+        "total_debits": 44529.96
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 99160.8,
+        "total_debits": 33117.53
+      }
+    ]
+  },
+  {
+    "case_id": "C04",
+    "zip_file": "statements/C04.zip",
+    "expected_verdict": "CLEAR",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 52282.46,
+        "total_debits": 79970.09
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 114184.16,
+        "total_debits": 38268.29
+      }
+    ]
+  },
+  {
+    "case_id": "C05",
+    "zip_file": "statements/C05.zip",
+    "expected_verdict": "REVIEW",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 96024.11,
+        "total_debits": 64406.33
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 27116.78,
+        "total_debits": 74218.04
+      },
+      {
+        "file_name": "statement-oct-2026.pdf",
+        "status": "failed or processed"
+      }
+    ]
+  },
+  {
+    "case_id": "C06",
+    "zip_file": "statements/C06.zip",
+    "expected_verdict": "REVIEW",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 65372.84,
+        "total_debits": 62857.23
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 84803.4,
+        "total_debits": 29507.09
+      }
+    ]
+  },
+  {
+    "case_id": "C07",
+    "zip_file": "statements/C07.zip",
+    "expected_verdict": "CLEAR",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 15272.22,
+        "total_debits": 54082.25
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 87296.12,
+        "total_debits": 27918.32
+      }
+    ]
+  },
+  {
+    "case_id": "C08",
+    "zip_file": "statements/C08.zip",
+    "expected_verdict": "HIT",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 53997.96,
+        "total_debits": 49698.62
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 87041.44,
+        "total_debits": 68811.99
+      }
+    ]
+  },
+  {
+    "case_id": "C09",
+    "zip_file": "statements/C09.zip",
+    "expected_verdict": "HIT",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 34046.64,
+        "total_debits": 35133.16
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 62929.79,
+        "total_debits": 44518.78
+      }
+    ]
+  },
+  {
+    "case_id": "C10",
+    "zip_file": "statements/C10.zip",
+    "expected_verdict": "REVIEW",
+    "expected_files": [
+      {
+        "file_name": "statement-aug-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Aug 2026 - 31 Aug 2026",
+        "total_credits": 72511.45,
+        "total_debits": 63835.49
+      },
+      {
+        "file_name": "statement-sep-2026.pdf",
+        "status": "processed",
+        "statement_period": "01 Sep 2026 - 30 Sep 2026",
+        "total_credits": 91961.24,
+        "total_debits": 52716.63
+      }
+    ]
+  }
+]

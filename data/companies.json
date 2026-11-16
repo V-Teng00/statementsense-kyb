@@ -1,0 +1,319 @@
+[
+  {
+    "company_id": "CO-001",
+    "name": "Kedai Runcit Harmoni Sdn Bhd",
+    "registration_no": "201601034512 (1199876-A)",
+    "incorporated_on": "2016-09-12",
+    "address": "No. 12, Jalan SS 2/24, Petaling Jaya, Selangor",
+    "industry": "Retail grocery",
+    "description": "Neighbourhood grocery chain with 4 outlets in Petaling Jaya.",
+    "officers": [
+      {
+        "person_id": "P001",
+        "role": "Director",
+        "appointed_on": "2019-01-15",
+        "resigned_on": null
+      },
+      {
+        "person_id": "P002",
+        "role": "Director",
+        "appointed_on": "2019-01-15",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P001",
+        "percent": 60
+      },
+      {
+        "holder_type": "person",
+        "holder_id": "P002",
+        "percent": 40
+      }
+    ]
+  },
+  {
+    "company_id": "CO-002",
+    "name": "Pantas Logistik Sdn Bhd",
+    "registration_no": "201901011234 (1321456-W)",
+    "incorporated_on": "2019-03-27",
+    "address": "Lot 5, Jalan Perusahaan 2, Ipoh, Perak",
+    "industry": "Logistics",
+    "description": "Last-mile delivery and warehousing for e-commerce sellers.",
+    "officers": [
+      {
+        "person_id": "P003",
+        "role": "Director",
+        "appointed_on": "2019-03-27",
+        "resigned_on": null
+      },
+      {
+        "person_id": "P004",
+        "role": "Director",
+        "appointed_on": "2019-03-27",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P003",
+        "percent": 70
+      },
+      {
+        "holder_type": "person",
+        "holder_id": "P004",
+        "percent": 30
+      }
+    ]
+  },
+  {
+    "company_id": "CO-003",
+    "name": "Sinar Maju Trdg. Sdn. Bhd.",
+    "registration_no": "201801023456 (1287345-K)",
+    "incorporated_on": "2018-06-04",
+    "address": "No. 8, Jalan Kenari 3, Puchong, Selangor",
+    "industry": "General trading",
+    "description": "Import and wholesale of household goods.",
+    "officers": [
+      {
+        "person_id": "P005",
+        "role": "Director",
+        "appointed_on": "2021-02-01",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P005",
+        "percent": 100
+      }
+    ]
+  },
+  {
+    "company_id": "CO-004",
+    "name": "Bayu Teknik Engineering Sdn Bhd",
+    "registration_no": "202001008765 (1361234-T)",
+    "incorporated_on": "2020-03-02",
+    "address": "No. 3, Jalan Industri 1, Shah Alam, Selangor",
+    "industry": "Mechanical engineering",
+    "description": "HVAC installation and maintenance for commercial buildings.",
+    "officers": [
+      {
+        "person_id": "P006",
+        "role": "Director",
+        "appointed_on": "2020-03-02",
+        "resigned_on": null
+      },
+      {
+        "person_id": "P007",
+        "role": "Director",
+        "appointed_on": "2020-03-02",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P006",
+        "percent": 50
+      },
+      {
+        "holder_type": "person",
+        "holder_id": "P007",
+        "percent": 50
+      }
+    ]
+  },
+  {
+    "company_id": "CO-005",
+    "name": "Golden Lotus Trading Sdn Bhd",
+    "registration_no": "201501027890 (1152789-H)",
+    "incorporated_on": "2015-07-21",
+    "address": "No. 45, Lebuh Pantai, George Town, Penang",
+    "industry": "Wholesale electronics",
+    "description": "Distribution of mobile phone accessories to retailers in the northern region.",
+    "officers": [
+      {
+        "person_id": "P008",
+        "role": "Director",
+        "appointed_on": "2015-07-21",
+        "resigned_on": null
+      },
+      {
+        "person_id": "P009",
+        "role": "Director",
+        "appointed_on": "2018-09-01",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P008",
+        "percent": 80
+      },
+      {
+        "holder_type": "person",
+        "holder_id": "P009",
+        "percent": 20
+      }
+    ]
+  },
+  {
+    "company_id": "CO-006",
+    "name": "Mega Prima Solutions Sdn Bhd",
+    "registration_no": "201701015678 (1231567-P)",
+    "incorporated_on": "2017-04-11",
+    "address": "Suite 9-2, Jalan Dato Bandar Tunggal, Seremban, Negeri Sembilan",
+    "industry": "IT services",
+    "description": "IT hardware supply and maintenance contracts for government agencies.",
+    "officers": [
+      {
+        "person_id": "P010",
+        "role": "Director",
+        "appointed_on": "2017-04-11",
+        "resigned_on": null
+      },
+      {
+        "person_id": "P011",
+        "role": "Director",
+        "appointed_on": "2017-04-11",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P010",
+        "percent": 65
+      },
+      {
+        "holder_type": "person",
+        "holder_id": "P011",
+        "percent": 35
+      }
+    ]
+  },
+  {
+    "company_id": "CO-007",
+    "name": "Lim Brothers Bakery Sdn Bhd",
+    "registration_no": "202101004321 (1405432-D)",
+    "incorporated_on": "2021-01-18",
+    "address": "No. 22, Jalan Penang, George Town, Penang",
+    "industry": "Food manufacturing",
+    "description": "Family bakery supplying bread to cafes in Penang.",
+    "officers": [
+      {
+        "person_id": "P012",
+        "role": "Director",
+        "appointed_on": "2021-01-18",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P012",
+        "percent": 100
+      }
+    ]
+  },
+  {
+    "company_id": "CO-008",
+    "name": "Cahaya Digital Ventures Sdn Bhd",
+    "registration_no": "202201019876 (1468976-U)",
+    "incorporated_on": "2022-05-09",
+    "address": "Level 12, Menara Mutiara, Jalan Tun Razak, Kuala Lumpur",
+    "industry": "Digital marketing",
+    "description": "Social media marketing and influencer campaigns.",
+    "officers": [
+      {
+        "person_id": "P013",
+        "role": "Director",
+        "appointed_on": "2022-05-09",
+        "resigned_on": null
+      },
+      {
+        "person_id": "P014",
+        "role": "Director",
+        "appointed_on": "2022-05-09",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P013",
+        "percent": 55
+      },
+      {
+        "holder_type": "person",
+        "holder_id": "P014",
+        "percent": 45
+      }
+    ]
+  },
+  {
+    "company_id": "CO-009",
+    "name": "Seri Murni Foods Sdn Bhd",
+    "registration_no": "201901027654 (1337654-X)",
+    "incorporated_on": "2019-08-05",
+    "address": "PLO 12, Kawasan Perindustrian Senai, Johor",
+    "industry": "Food processing",
+    "description": "Frozen food processing and distribution.",
+    "officers": [
+      {
+        "person_id": "P015",
+        "role": "Director",
+        "appointed_on": "2019-08-05",
+        "resigned_on": null
+      },
+      {
+        "person_id": "P016",
+        "role": "Director",
+        "appointed_on": "2019-08-05",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P017",
+        "percent": 70
+      },
+      {
+        "holder_type": "person",
+        "holder_id": "P015",
+        "percent": 30
+      }
+    ]
+  },
+  {
+    "company_id": "CO-010",
+    "name": "Anggerik Mewah Interior Sdn Bhd",
+    "registration_no": "201601009988 (1176988-M)",
+    "incorporated_on": "2016-03-30",
+    "address": "No. 7, Jalan Bangsar, Kuala Lumpur",
+    "industry": "Interior design",
+    "description": "Interior fit-out for offices and retail units.",
+    "officers": [
+      {
+        "person_id": "P018",
+        "role": "Director",
+        "appointed_on": "2016-03-30",
+        "resigned_on": null
+      }
+    ],
+    "shareholders": [
+      {
+        "holder_type": "person",
+        "holder_id": "P018",
+        "percent": 100
+      }
+    ]
+  }
+]

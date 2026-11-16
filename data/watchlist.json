@@ -1,0 +1,2593 @@
+[
+  {
+    "entry_id": "WL-0007",
+    "entry_type": "individual",
+    "name": "Rosli Hamzah",
+    "aliases": [
+      "Rosli bin Hamzah"
+    ],
+    "id_number": "710415-08-5531",
+    "registration_no": null,
+    "date_of_birth": "1971-04-15",
+    "list": "Internal Blacklist",
+    "reason": "Defaulted on two SME facilities with falsified invoices.",
+    "listed_on": "2023-05-18"
+  },
+  {
+    "entry_id": "WL-0015",
+    "entry_type": "entity",
+    "name": "Sinar Maju Trading Sdn Bhd",
+    "aliases": [
+      "Sinar Maju Trading"
+    ],
+    "id_number": null,
+    "registration_no": "201801023456 (1287345-K)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for operating an unlicensed payment scheme.",
+    "listed_on": "2025-02-10"
+  },
+  {
+    "entry_id": "WL-0023",
+    "entry_type": "individual",
+    "name": "Ahmad Faizal bin Rahman",
+    "aliases": [
+      "Ahmad Faizal Rahman"
+    ],
+    "id_number": "650203-01-5419",
+    "registration_no": null,
+    "date_of_birth": "1965-02-03",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2022-11-30"
+  },
+  {
+    "entry_id": "WL-0031",
+    "entry_type": "individual",
+    "name": "Tan Wei Ming",
+    "aliases": [
+      "Michael Tan Wei Ming",
+      "Tan W. M."
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1979-08-12",
+    "list": "Internal Blacklist",
+    "reason": "Absconded after a merchant cash advance; collateral documents found forged.",
+    "listed_on": "2024-07-09"
+  },
+  {
+    "entry_id": "WL-0061",
+    "entry_type": "entity",
+    "name": "Mega Prima Solutions",
+    "aliases": [
+      "Mega Prima Solutions Enterprise"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for submitting false invoices on government contracts.",
+    "listed_on": "2026-06-10"
+  },
+  {
+    "entry_id": "WL-0066",
+    "entry_type": "individual",
+    "name": "Farid Osman",
+    "aliases": [
+      "Farid bin Osman"
+    ],
+    "id_number": "870614-14-5589",
+    "registration_no": null,
+    "date_of_birth": "1987-06-14",
+    "list": "Internal Blacklist",
+    "reason": "Account holder of mule accounts used to move scam proceeds.",
+    "listed_on": "2026-09-30"
+  },
+  {
+    "entry_id": "WL-0042",
+    "entry_type": "individual",
+    "name": "Chong Siew Ling",
+    "aliases": [
+      "Chong S. L."
+    ],
+    "id_number": "741201-01-5682",
+    "registration_no": null,
+    "date_of_birth": "1974-12-01",
+    "list": "Internal Blacklist",
+    "reason": "Beneficial owner of a borrower that diverted loan proceeds offshore.",
+    "listed_on": "2023-10-02"
+  },
+  {
+    "entry_id": "WL-0058",
+    "entry_type": "individual",
+    "name": "Raju a/l Muthusamy",
+    "aliases": [
+      "Raju Muthu"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1982-06-14",
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2025-06-20"
+  },
+  {
+    "entry_id": "WL-0101",
+    "entry_type": "individual",
+    "name": "Ridzuan bin Salleh",
+    "aliases": [
+      "Ridzuan Salleh"
+    ],
+    "id_number": "690324-14-6827",
+    "registration_no": null,
+    "date_of_birth": "1969-03-24",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2019-01-01"
+  },
+  {
+    "entry_id": "WL-0102",
+    "entry_type": "individual",
+    "name": "Rozita binti Ismail",
+    "aliases": [
+      "Rozita Ismail"
+    ],
+    "id_number": "900423-10-5859",
+    "registration_no": null,
+    "date_of_birth": "1990-04-23",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2019-03-01"
+  },
+  {
+    "entry_id": "WL-0103",
+    "entry_type": "individual",
+    "name": "Shahrul bin Salleh",
+    "aliases": [
+      "Shahrul Salleh"
+    ],
+    "id_number": "760203-07-6735",
+    "registration_no": null,
+    "date_of_birth": "1976-02-03",
+    "list": "Regulatory Alert",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2026-09-01"
+  },
+  {
+    "entry_id": "WL-0104",
+    "entry_type": "individual",
+    "name": "Ganesan a/l Velu",
+    "aliases": [
+      "Ganesan"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1973-11-20",
+    "list": "Internal Blacklist",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2019-11-01"
+  },
+  {
+    "entry_id": "WL-0105",
+    "entry_type": "individual",
+    "name": "Zulkifli bin Salleh",
+    "aliases": [
+      "Zulkifli Salleh"
+    ],
+    "id_number": "610709-07-5333",
+    "registration_no": null,
+    "date_of_birth": "1961-07-09",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2020-10-01"
+  },
+  {
+    "entry_id": "WL-0106",
+    "entry_type": "individual",
+    "name": "Lau Mei Fong",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1984-07-09",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2024-01-01"
+  },
+  {
+    "entry_id": "WL-0107",
+    "entry_type": "individual",
+    "name": "Hakim bin Bakar",
+    "aliases": [
+      "Hakim Bakar"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1972-02-07",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2022-11-01"
+  },
+  {
+    "entry_id": "WL-0108",
+    "entry_type": "individual",
+    "name": "Devi a/l Pillai",
+    "aliases": [
+      "Devi"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1971-03-08",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2025-10-01"
+  },
+  {
+    "entry_id": "WL-0109",
+    "entry_type": "individual",
+    "name": "Shahrul bin Jaafar",
+    "aliases": [
+      "Shahrul Jaafar"
+    ],
+    "id_number": "860225-01-5313",
+    "registration_no": null,
+    "date_of_birth": "1986-02-25",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2020-07-01"
+  },
+  {
+    "entry_id": "WL-0110",
+    "entry_type": "individual",
+    "name": "Kavitha a/l Velu",
+    "aliases": [
+      "Kavitha"
+    ],
+    "id_number": "551124-10-6537",
+    "registration_no": null,
+    "date_of_birth": "1955-11-24",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2020-05-01"
+  },
+  {
+    "entry_id": "WL-0111",
+    "entry_type": "individual",
+    "name": "Koh Kok Wai",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1966-09-04",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2022-03-01"
+  },
+  {
+    "entry_id": "WL-0112",
+    "entry_type": "individual",
+    "name": "Suraya binti Ismail",
+    "aliases": [
+      "Suraya Ismail"
+    ],
+    "id_number": "930616-07-6799",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2019-04-01"
+  },
+  {
+    "entry_id": "WL-0113",
+    "entry_type": "entity",
+    "name": "Cemerlang Cemerlang Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201001897549 (1358582-X)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2026-09-01"
+  },
+  {
+    "entry_id": "WL-0114",
+    "entry_type": "individual",
+    "name": "Soo Li Ying",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1968-09-25",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2024-08-01"
+  },
+  {
+    "entry_id": "WL-0115",
+    "entry_type": "entity",
+    "name": "Kencana Cemerlang Capital Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201501167136 (1154508-A)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2022-01-01"
+  },
+  {
+    "entry_id": "WL-0116",
+    "entry_type": "individual",
+    "name": "Lau Boon Seng",
+    "aliases": [],
+    "id_number": "570603-07-6370",
+    "registration_no": null,
+    "date_of_birth": "1957-06-03",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2026-04-01"
+  },
+  {
+    "entry_id": "WL-0118",
+    "entry_type": "individual",
+    "name": "Ho Li Ying",
+    "aliases": [],
+    "id_number": "841202-14-5201",
+    "registration_no": null,
+    "date_of_birth": "1984-12-02",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2020-04-01"
+  },
+  {
+    "entry_id": "WL-0119",
+    "entry_type": "individual",
+    "name": "Chua Li Ying",
+    "aliases": [],
+    "id_number": "660515-01-5907",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2019-11-01"
+  },
+  {
+    "entry_id": "WL-0120",
+    "entry_type": "entity",
+    "name": "Bintang Cemerlang Capital Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201301526156 (1309231-P)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2019-03-01"
+  },
+  {
+    "entry_id": "WL-0121",
+    "entry_type": "individual",
+    "name": "Kavitha a/l Rajan",
+    "aliases": [
+      "Kavitha"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2021-04-01"
+  },
+  {
+    "entry_id": "WL-0122",
+    "entry_type": "individual",
+    "name": "Suresh a/l Arumugam",
+    "aliases": [
+      "Suresh"
+    ],
+    "id_number": "750102-10-6882",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2020-03-01"
+  },
+  {
+    "entry_id": "WL-0123",
+    "entry_type": "individual",
+    "name": "Nazri bin Bakar",
+    "aliases": [
+      "Nazri Bakar"
+    ],
+    "id_number": "621008-01-6268",
+    "registration_no": null,
+    "date_of_birth": "1962-10-08",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2024-05-01"
+  },
+  {
+    "entry_id": "WL-0124",
+    "entry_type": "individual",
+    "name": "Lau Siew Mei",
+    "aliases": [],
+    "id_number": "800322-08-5647",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2026-10-01"
+  },
+  {
+    "entry_id": "WL-0125",
+    "entry_type": "entity",
+    "name": "Cemerlang Cemerlang Credit Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201401630458 (1078082-C)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2022-06-01"
+  },
+  {
+    "entry_id": "WL-0126",
+    "entry_type": "individual",
+    "name": "Khoo Siew Mei",
+    "aliases": [],
+    "id_number": "941117-10-5613",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2023-02-01"
+  },
+  {
+    "entry_id": "WL-0127",
+    "entry_type": "entity",
+    "name": "Mutiara Perdana Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201601395442 (1434210-D)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2022-11-01"
+  },
+  {
+    "entry_id": "WL-0128",
+    "entry_type": "individual",
+    "name": "Zarina binti Daud",
+    "aliases": [
+      "Zarina Daud"
+    ],
+    "id_number": "580221-07-5090",
+    "registration_no": null,
+    "date_of_birth": "1958-02-21",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2021-12-01"
+  },
+  {
+    "entry_id": "WL-0129",
+    "entry_type": "individual",
+    "name": "Khoo Ah Kow",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1962-02-23",
+    "list": "Regulatory Alert",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2021-07-01"
+  },
+  {
+    "entry_id": "WL-0130",
+    "entry_type": "individual",
+    "name": "Hafiz bin Mokhtar",
+    "aliases": [
+      "Hafiz Mokhtar"
+    ],
+    "id_number": "681108-07-6597",
+    "registration_no": null,
+    "date_of_birth": "1968-11-08",
+    "list": "Regulatory Alert",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2021-04-01"
+  },
+  {
+    "entry_id": "WL-0131",
+    "entry_type": "entity",
+    "name": "Wawasan Utama Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201301872343 (1148321-X)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2023-03-01"
+  },
+  {
+    "entry_id": "WL-0132",
+    "entry_type": "entity",
+    "name": "Cemerlang Utama Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301333238 (1009267-P)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2022-04-01"
+  },
+  {
+    "entry_id": "WL-0133",
+    "entry_type": "individual",
+    "name": "Hakim bin Daud",
+    "aliases": [
+      "Hakim Daud"
+    ],
+    "id_number": "590512-08-6391",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2019-02-01"
+  },
+  {
+    "entry_id": "WL-0134",
+    "entry_type": "entity",
+    "name": "Jaya Wawasan Logistics Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201601140115 (913668-U)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2024-07-01"
+  },
+  {
+    "entry_id": "WL-0135",
+    "entry_type": "individual",
+    "name": "Ho Pei Shan",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1967-05-02",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2024-07-01"
+  },
+  {
+    "entry_id": "WL-0136",
+    "entry_type": "individual",
+    "name": "Teh Pei Shan",
+    "aliases": [],
+    "id_number": "751128-07-6038",
+    "registration_no": null,
+    "date_of_birth": "1975-11-28",
+    "list": "Regulatory Alert",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2025-12-01"
+  },
+  {
+    "entry_id": "WL-0137",
+    "entry_type": "individual",
+    "name": "Farah binti Bakar",
+    "aliases": [
+      "Farah Bakar"
+    ],
+    "id_number": "661019-10-6707",
+    "registration_no": null,
+    "date_of_birth": "1966-10-19",
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2025-10-01"
+  },
+  {
+    "entry_id": "WL-0138",
+    "entry_type": "individual",
+    "name": "Aini binti Talib",
+    "aliases": [
+      "Aini Talib"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2020-05-01"
+  },
+  {
+    "entry_id": "WL-0139",
+    "entry_type": "individual",
+    "name": "Teh Boon Seng",
+    "aliases": [],
+    "id_number": "701110-05-5301",
+    "registration_no": null,
+    "date_of_birth": "1970-11-10",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2020-08-01"
+  },
+  {
+    "entry_id": "WL-0140",
+    "entry_type": "individual",
+    "name": "Lau Li Ying",
+    "aliases": [],
+    "id_number": "860708-14-5011",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2022-03-01"
+  },
+  {
+    "entry_id": "WL-0141",
+    "entry_type": "entity",
+    "name": "Mutiara Perdana Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "200901684482 (1061303-B)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2026-11-01"
+  },
+  {
+    "entry_id": "WL-0142",
+    "entry_type": "individual",
+    "name": "Teh Jun Hao",
+    "aliases": [],
+    "id_number": "941217-10-5913",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2026-05-01"
+  },
+  {
+    "entry_id": "WL-0143",
+    "entry_type": "entity",
+    "name": "Setia Jaya Credit Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301757193 (1050867-H)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2023-04-01"
+  },
+  {
+    "entry_id": "WL-0144",
+    "entry_type": "individual",
+    "name": "Liyana binti Yaakob",
+    "aliases": [
+      "Liyana Yaakob"
+    ],
+    "id_number": "630308-05-6446",
+    "registration_no": null,
+    "date_of_birth": "1963-03-08",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2024-09-01"
+  },
+  {
+    "entry_id": "WL-0146",
+    "entry_type": "entity",
+    "name": "Indah Mutiara Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202001600149 (806182-K)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2025-09-01"
+  },
+  {
+    "entry_id": "WL-0147",
+    "entry_type": "individual",
+    "name": "Soo Kian Hock",
+    "aliases": [],
+    "id_number": "860409-01-5796",
+    "registration_no": null,
+    "date_of_birth": "1986-04-09",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2021-08-01"
+  },
+  {
+    "entry_id": "WL-0148",
+    "entry_type": "entity",
+    "name": "Indah Perdana Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202001720644 (1391807-V)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2025-03-01"
+  },
+  {
+    "entry_id": "WL-0149",
+    "entry_type": "entity",
+    "name": "Wawasan Bintang Trading Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202001443254 (1021941-P)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2025-05-01"
+  },
+  {
+    "entry_id": "WL-0150",
+    "entry_type": "entity",
+    "name": "Utama Jaya Ventures Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301120324 (1365621-A)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2020-11-01"
+  },
+  {
+    "entry_id": "WL-0151",
+    "entry_type": "individual",
+    "name": "Nazri bin Salleh",
+    "aliases": [
+      "Nazri Salleh"
+    ],
+    "id_number": "561005-08-6371",
+    "registration_no": null,
+    "date_of_birth": "1956-10-05",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2023-06-01"
+  },
+  {
+    "entry_id": "WL-0152",
+    "entry_type": "individual",
+    "name": "Goh Mei Fong",
+    "aliases": [],
+    "id_number": "740219-07-6179",
+    "registration_no": null,
+    "date_of_birth": "1974-02-19",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2022-02-01"
+  },
+  {
+    "entry_id": "WL-0153",
+    "entry_type": "individual",
+    "name": "Ravi a/l Krishnan",
+    "aliases": [
+      "Ravi"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1974-11-20",
+    "list": "Sanctions",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2024-09-01"
+  },
+  {
+    "entry_id": "WL-0154",
+    "entry_type": "individual",
+    "name": "Suraya binti Mokhtar",
+    "aliases": [
+      "Suraya Mokhtar"
+    ],
+    "id_number": "550727-08-6967",
+    "registration_no": null,
+    "date_of_birth": "1955-07-27",
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2025-03-01"
+  },
+  {
+    "entry_id": "WL-0156",
+    "entry_type": "entity",
+    "name": "Perdana Kencana Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202101965845 (1421254-H)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2020-05-01"
+  },
+  {
+    "entry_id": "WL-0158",
+    "entry_type": "individual",
+    "name": "Azman bin Talib",
+    "aliases": [
+      "Azman Talib"
+    ],
+    "id_number": "750316-07-5697",
+    "registration_no": null,
+    "date_of_birth": "1975-03-16",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2019-09-01"
+  },
+  {
+    "entry_id": "WL-0160",
+    "entry_type": "individual",
+    "name": "Devi a/l Arumugam",
+    "aliases": [
+      "Devi"
+    ],
+    "id_number": "860826-07-5453",
+    "registration_no": null,
+    "date_of_birth": "1986-08-26",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2024-08-01"
+  },
+  {
+    "entry_id": "WL-0161",
+    "entry_type": "individual",
+    "name": "Liyana binti Mokhtar",
+    "aliases": [
+      "Liyana Mokhtar"
+    ],
+    "id_number": "771215-07-5472",
+    "registration_no": null,
+    "date_of_birth": "1977-12-15",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2020-12-01"
+  },
+  {
+    "entry_id": "WL-0162",
+    "entry_type": "individual",
+    "name": "Priya a/l Pillai",
+    "aliases": [
+      "Priya"
+    ],
+    "id_number": "681216-10-6556",
+    "registration_no": null,
+    "date_of_birth": "1968-12-16",
+    "list": "Regulatory Alert",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2022-05-01"
+  },
+  {
+    "entry_id": "WL-0163",
+    "entry_type": "individual",
+    "name": "Azman bin Jaafar",
+    "aliases": [
+      "Azman Jaafar"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1963-05-02",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2026-02-01"
+  },
+  {
+    "entry_id": "WL-0164",
+    "entry_type": "entity",
+    "name": "Indah Jaya Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301561865 (1157256-C)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2026-02-01"
+  },
+  {
+    "entry_id": "WL-0165",
+    "entry_type": "entity",
+    "name": "Utama Kencana Ventures Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "200901259097 (956445-X)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2020-04-01"
+  },
+  {
+    "entry_id": "WL-0166",
+    "entry_type": "individual",
+    "name": "Ravi a/l Velu",
+    "aliases": [
+      "Ravi"
+    ],
+    "id_number": "790815-10-5878",
+    "registration_no": null,
+    "date_of_birth": "1979-08-15",
+    "list": "Sanctions",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2020-04-01"
+  },
+  {
+    "entry_id": "WL-0167",
+    "entry_type": "individual",
+    "name": "Zulkifli bin Hassan",
+    "aliases": [
+      "Zulkifli Hassan"
+    ],
+    "id_number": "700318-01-5836",
+    "registration_no": null,
+    "date_of_birth": "1970-03-18",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2023-01-01"
+  },
+  {
+    "entry_id": "WL-0168",
+    "entry_type": "individual",
+    "name": "Yeoh Boon Seng",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1969-05-26",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2020-09-01"
+  },
+  {
+    "entry_id": "WL-0169",
+    "entry_type": "individual",
+    "name": "Ridzuan bin Hassan",
+    "aliases": [
+      "Ridzuan Hassan"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1959-01-06",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2026-02-01"
+  },
+  {
+    "entry_id": "WL-0170",
+    "entry_type": "individual",
+    "name": "Nurul binti Daud",
+    "aliases": [
+      "Nurul Daud"
+    ],
+    "id_number": "870916-10-5081",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2023-01-01"
+  },
+  {
+    "entry_id": "WL-0172",
+    "entry_type": "entity",
+    "name": "Indah Bintang Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301644173 (1483157-P)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2025-11-01"
+  },
+  {
+    "entry_id": "WL-0173",
+    "entry_type": "entity",
+    "name": "Cemerlang Kencana Holdings Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202101449499 (1136653-V)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2024-07-01"
+  },
+  {
+    "entry_id": "WL-0174",
+    "entry_type": "individual",
+    "name": "Nurul binti Jaafar",
+    "aliases": [
+      "Nurul Jaafar"
+    ],
+    "id_number": "570803-07-5237",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2019-11-01"
+  },
+  {
+    "entry_id": "WL-0175",
+    "entry_type": "entity",
+    "name": "Kencana Utama Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201401643623 (1179353-U)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2019-04-01"
+  },
+  {
+    "entry_id": "WL-0176",
+    "entry_type": "individual",
+    "name": "Syafiq bin Talib",
+    "aliases": [
+      "Syafiq Talib"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1986-02-01",
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2023-09-01"
+  },
+  {
+    "entry_id": "WL-0178",
+    "entry_type": "individual",
+    "name": "Shahrul bin Talib",
+    "aliases": [
+      "Shahrul Talib"
+    ],
+    "id_number": "730923-08-5967",
+    "registration_no": null,
+    "date_of_birth": "1973-09-23",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2025-04-01"
+  },
+  {
+    "entry_id": "WL-0179",
+    "entry_type": "entity",
+    "name": "Perdana Mutiara Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201001389666 (1235098-K)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2019-05-01"
+  },
+  {
+    "entry_id": "WL-0181",
+    "entry_type": "individual",
+    "name": "Teh Kok Wai",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2025-04-01"
+  },
+  {
+    "entry_id": "WL-0182",
+    "entry_type": "entity",
+    "name": "Utama Bintang Holdings Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301839485 (1199749-M)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2026-01-01"
+  },
+  {
+    "entry_id": "WL-0183",
+    "entry_type": "individual",
+    "name": "Selvam a/l Krishnan",
+    "aliases": [
+      "Selvam"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1983-02-17",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2021-02-01"
+  },
+  {
+    "entry_id": "WL-0184",
+    "entry_type": "individual",
+    "name": "Selvam a/l Velu",
+    "aliases": [
+      "Selvam"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2024-11-01"
+  },
+  {
+    "entry_id": "WL-0185",
+    "entry_type": "individual",
+    "name": "Suresh a/l Velu",
+    "aliases": [
+      "Suresh"
+    ],
+    "id_number": "590421-07-5465",
+    "registration_no": null,
+    "date_of_birth": "1959-04-21",
+    "list": "Regulatory Alert",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2020-08-01"
+  },
+  {
+    "entry_id": "WL-0186",
+    "entry_type": "individual",
+    "name": "Azman bin Ismail",
+    "aliases": [
+      "Azman Ismail"
+    ],
+    "id_number": "750110-08-5298",
+    "registration_no": null,
+    "date_of_birth": "1975-01-10",
+    "list": "Regulatory Alert",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2021-03-01"
+  },
+  {
+    "entry_id": "WL-0188",
+    "entry_type": "individual",
+    "name": "Soo Mei Fong",
+    "aliases": [],
+    "id_number": "690821-07-6365",
+    "registration_no": null,
+    "date_of_birth": "1969-08-21",
+    "list": "Regulatory Alert",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2021-02-01"
+  },
+  {
+    "entry_id": "WL-0189",
+    "entry_type": "individual",
+    "name": "Hidayah binti Daud",
+    "aliases": [
+      "Hidayah Daud"
+    ],
+    "id_number": "950723-07-5407",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2022-07-01"
+  },
+  {
+    "entry_id": "WL-0190",
+    "entry_type": "individual",
+    "name": "Koh Ah Kow",
+    "aliases": [],
+    "id_number": "800501-14-6593",
+    "registration_no": null,
+    "date_of_birth": "1980-05-01",
+    "list": "Internal Blacklist",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2026-05-01"
+  },
+  {
+    "entry_id": "WL-0193",
+    "entry_type": "individual",
+    "name": "Suresh a/l Nair",
+    "aliases": [
+      "Suresh"
+    ],
+    "id_number": "830119-05-5184",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2021-04-01"
+  },
+  {
+    "entry_id": "WL-0195",
+    "entry_type": "individual",
+    "name": "Faizal bin Daud",
+    "aliases": [
+      "Faizal Daud"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2021-04-01"
+  },
+  {
+    "entry_id": "WL-0196",
+    "entry_type": "entity",
+    "name": "Mutiara Setia Global Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201901194689 (1213741-A)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2026-06-01"
+  },
+  {
+    "entry_id": "WL-0198",
+    "entry_type": "entity",
+    "name": "Gemilang Cemerlang Capital Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301126240 (1449641-T)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2020-11-01"
+  },
+  {
+    "entry_id": "WL-0199",
+    "entry_type": "entity",
+    "name": "Mutiara Jaya Global Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201101246566 (847549-A)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2020-02-01"
+  },
+  {
+    "entry_id": "WL-0200",
+    "entry_type": "individual",
+    "name": "Ho Jun Hao",
+    "aliases": [],
+    "id_number": "781124-10-5858",
+    "registration_no": null,
+    "date_of_birth": "1978-11-24",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2025-11-01"
+  },
+  {
+    "entry_id": "WL-0201",
+    "entry_type": "individual",
+    "name": "Ho Siew Mei",
+    "aliases": [],
+    "id_number": "571212-08-6946",
+    "registration_no": null,
+    "date_of_birth": "1957-12-12",
+    "list": "Regulatory Alert",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2024-09-01"
+  },
+  {
+    "entry_id": "WL-0202",
+    "entry_type": "entity",
+    "name": "Setia Gemilang Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202001389282 (999028-B)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2022-11-01"
+  },
+  {
+    "entry_id": "WL-0204",
+    "entry_type": "individual",
+    "name": "Hidayah binti Salleh",
+    "aliases": [
+      "Hidayah Salleh"
+    ],
+    "id_number": "590907-05-5672",
+    "registration_no": null,
+    "date_of_birth": "1959-09-07",
+    "list": "Sanctions",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2023-03-01"
+  },
+  {
+    "entry_id": "WL-0205",
+    "entry_type": "entity",
+    "name": "Perdana Jaya Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201101793169 (827032-C)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2022-10-01"
+  },
+  {
+    "entry_id": "WL-0206",
+    "entry_type": "individual",
+    "name": "Hafiz bin Hassan",
+    "aliases": [
+      "Hafiz Hassan"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1981-09-04",
+    "list": "Regulatory Alert",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2020-08-01"
+  },
+  {
+    "entry_id": "WL-0208",
+    "entry_type": "entity",
+    "name": "Setia Perdana Trading Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202201774591 (832663-A)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2025-11-01"
+  },
+  {
+    "entry_id": "WL-0210",
+    "entry_type": "entity",
+    "name": "Gemilang Indah Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201001232321 (1088375-U)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2025-10-01"
+  },
+  {
+    "entry_id": "WL-0212",
+    "entry_type": "individual",
+    "name": "Khoo Kian Hock",
+    "aliases": [],
+    "id_number": "820808-08-5816",
+    "registration_no": null,
+    "date_of_birth": "1982-08-08",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2025-06-01"
+  },
+  {
+    "entry_id": "WL-0214",
+    "entry_type": "individual",
+    "name": "Ganesan a/l Rajan",
+    "aliases": [
+      "Ganesan"
+    ],
+    "id_number": "611224-05-6139",
+    "registration_no": null,
+    "date_of_birth": "1961-12-24",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2024-11-01"
+  },
+  {
+    "entry_id": "WL-0215",
+    "entry_type": "individual",
+    "name": "Farah binti Ismail",
+    "aliases": [
+      "Farah Ismail"
+    ],
+    "id_number": "731010-10-6039",
+    "registration_no": null,
+    "date_of_birth": "1973-10-10",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2022-02-01"
+  },
+  {
+    "entry_id": "WL-0216",
+    "entry_type": "individual",
+    "name": "Goh Siew Mei",
+    "aliases": [],
+    "id_number": "910426-10-6995",
+    "registration_no": null,
+    "date_of_birth": "1991-04-26",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2019-10-01"
+  },
+  {
+    "entry_id": "WL-0217",
+    "entry_type": "entity",
+    "name": "Mutiara Jaya Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201301386544 (1123993-K)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2021-03-01"
+  },
+  {
+    "entry_id": "WL-0218",
+    "entry_type": "individual",
+    "name": "Chua Ah Kow",
+    "aliases": [],
+    "id_number": "601217-08-5929",
+    "registration_no": null,
+    "date_of_birth": "1960-12-17",
+    "list": "Regulatory Alert",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2024-10-01"
+  },
+  {
+    "entry_id": "WL-0220",
+    "entry_type": "entity",
+    "name": "Bintang Setia Ventures Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201601564637 (1494093-M)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2025-05-01"
+  },
+  {
+    "entry_id": "WL-0221",
+    "entry_type": "individual",
+    "name": "Teh Li Ying",
+    "aliases": [],
+    "id_number": "620522-08-6079",
+    "registration_no": null,
+    "date_of_birth": "1962-05-22",
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2025-10-01"
+  },
+  {
+    "entry_id": "WL-0222",
+    "entry_type": "individual",
+    "name": "Amirul bin Hassan",
+    "aliases": [
+      "Amirul Hassan"
+    ],
+    "id_number": "710511-08-6529",
+    "registration_no": null,
+    "date_of_birth": "1971-05-11",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2022-09-01"
+  },
+  {
+    "entry_id": "WL-0224",
+    "entry_type": "individual",
+    "name": "Ho Ah Kow",
+    "aliases": [],
+    "id_number": "840228-08-6174",
+    "registration_no": null,
+    "date_of_birth": "1984-02-28",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2023-02-01"
+  },
+  {
+    "entry_id": "WL-0225",
+    "entry_type": "individual",
+    "name": "Priya a/l Velu",
+    "aliases": [
+      "Priya"
+    ],
+    "id_number": "841212-01-5498",
+    "registration_no": null,
+    "date_of_birth": "1984-12-12",
+    "list": "Regulatory Alert",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2020-07-01"
+  },
+  {
+    "entry_id": "WL-0226",
+    "entry_type": "entity",
+    "name": "Mutiara Gemilang Capital Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201801916964 (976299-B)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2022-06-01"
+  },
+  {
+    "entry_id": "WL-0228",
+    "entry_type": "individual",
+    "name": "Faizal bin Latif",
+    "aliases": [
+      "Faizal Latif"
+    ],
+    "id_number": "641103-14-6011",
+    "registration_no": null,
+    "date_of_birth": "1964-11-03",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2026-11-01"
+  },
+  {
+    "entry_id": "WL-0229",
+    "entry_type": "entity",
+    "name": "Indah Setia Logistics Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201801757685 (1131495-C)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2026-08-01"
+  },
+  {
+    "entry_id": "WL-0231",
+    "entry_type": "individual",
+    "name": "Aini binti Ismail",
+    "aliases": [
+      "Aini Ismail"
+    ],
+    "id_number": "580627-14-6769",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2025-08-01"
+  },
+  {
+    "entry_id": "WL-0232",
+    "entry_type": "individual",
+    "name": "Suresh a/l Rajan",
+    "aliases": [
+      "Suresh"
+    ],
+    "id_number": "911107-08-6026",
+    "registration_no": null,
+    "date_of_birth": "1991-11-07",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2020-06-01"
+  },
+  {
+    "entry_id": "WL-0233",
+    "entry_type": "entity",
+    "name": "Cemerlang Perdana Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "200901359778 (1259022-P)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2024-06-01"
+  },
+  {
+    "entry_id": "WL-0234",
+    "entry_type": "entity",
+    "name": "Utama Utama Holdings Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "200901927564 (1461532-V)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2024-02-01"
+  },
+  {
+    "entry_id": "WL-0235",
+    "entry_type": "individual",
+    "name": "Ridzuan bin Latif",
+    "aliases": [
+      "Ridzuan Latif"
+    ],
+    "id_number": "640603-05-6877",
+    "registration_no": null,
+    "date_of_birth": "1964-06-03",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2021-10-01"
+  },
+  {
+    "entry_id": "WL-0236",
+    "entry_type": "individual",
+    "name": "Liyana binti Bakar",
+    "aliases": [
+      "Liyana Bakar"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2020-11-01"
+  },
+  {
+    "entry_id": "WL-0237",
+    "entry_type": "individual",
+    "name": "Ng Chin Wah",
+    "aliases": [],
+    "id_number": "740307-08-5393",
+    "registration_no": null,
+    "date_of_birth": "1974-03-07",
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2020-05-01"
+  },
+  {
+    "entry_id": "WL-0238",
+    "entry_type": "entity",
+    "name": "Cemerlang Perdana Credit Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "200901794083 (1153123-X)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2025-03-01"
+  },
+  {
+    "entry_id": "WL-0239",
+    "entry_type": "individual",
+    "name": "Priya a/l Arumugam",
+    "aliases": [
+      "Priya"
+    ],
+    "id_number": "830114-14-5486",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2026-04-01"
+  },
+  {
+    "entry_id": "WL-0240",
+    "entry_type": "individual",
+    "name": "Zarina binti Salleh",
+    "aliases": [
+      "Zarina Salleh"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1978-11-19",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2025-03-01"
+  },
+  {
+    "entry_id": "WL-0241",
+    "entry_type": "entity",
+    "name": "Indah Wawasan Trading Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "200901772324 (1303935-K)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2020-05-01"
+  },
+  {
+    "entry_id": "WL-0242",
+    "entry_type": "individual",
+    "name": "Aini binti Jaafar",
+    "aliases": [
+      "Aini Jaafar"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1964-07-03",
+    "list": "Regulatory Alert",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2019-07-01"
+  },
+  {
+    "entry_id": "WL-0245",
+    "entry_type": "individual",
+    "name": "Hakim bin Hassan",
+    "aliases": [
+      "Hakim Hassan"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1963-01-10",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2026-10-01"
+  },
+  {
+    "entry_id": "WL-0247",
+    "entry_type": "entity",
+    "name": "Perdana Mutiara Logistics Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202101216587 (1102096-D)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2019-04-01"
+  },
+  {
+    "entry_id": "WL-0248",
+    "entry_type": "individual",
+    "name": "Devi a/l Krishnan",
+    "aliases": [
+      "Devi"
+    ],
+    "id_number": "620820-14-6055",
+    "registration_no": null,
+    "date_of_birth": "1962-08-20",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2023-07-01"
+  },
+  {
+    "entry_id": "WL-0249",
+    "entry_type": "individual",
+    "name": "Hidayah binti Bakar",
+    "aliases": [
+      "Hidayah Bakar"
+    ],
+    "id_number": "661122-07-5138",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2019-07-01"
+  },
+  {
+    "entry_id": "WL-0250",
+    "entry_type": "entity",
+    "name": "Bintang Setia Global Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201901365971 (817031-K)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2022-12-01"
+  },
+  {
+    "entry_id": "WL-0251",
+    "entry_type": "individual",
+    "name": "Hidayah binti Mokhtar",
+    "aliases": [
+      "Hidayah Mokhtar"
+    ],
+    "id_number": "630112-14-5358",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2026-11-01"
+  },
+  {
+    "entry_id": "WL-0253",
+    "entry_type": "individual",
+    "name": "Amirul bin Ismail",
+    "aliases": [
+      "Amirul Ismail"
+    ],
+    "id_number": "750517-10-5969",
+    "registration_no": null,
+    "date_of_birth": "1975-05-17",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2023-06-01"
+  },
+  {
+    "entry_id": "WL-0254",
+    "entry_type": "entity",
+    "name": "Bintang Setia Holdings Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201601230521 (1185896-M)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2025-06-01"
+  },
+  {
+    "entry_id": "WL-0255",
+    "entry_type": "entity",
+    "name": "Kencana Mutiara Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201901936020 (1344500-H)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2020-07-01"
+  },
+  {
+    "entry_id": "WL-0256",
+    "entry_type": "individual",
+    "name": "Kavitha a/l Nair",
+    "aliases": [
+      "Kavitha"
+    ],
+    "id_number": "610211-07-5913",
+    "registration_no": null,
+    "date_of_birth": "1961-02-11",
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2026-06-01"
+  },
+  {
+    "entry_id": "WL-0258",
+    "entry_type": "entity",
+    "name": "Jaya Setia Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201001803787 (1468480-M)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2019-03-01"
+  },
+  {
+    "entry_id": "WL-0259",
+    "entry_type": "entity",
+    "name": "Setia Kencana Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201201170499 (1047459-X)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2024-07-01"
+  },
+  {
+    "entry_id": "WL-0260",
+    "entry_type": "entity",
+    "name": "Bintang Indah Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202201488984 (1190084-P)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2024-07-01"
+  },
+  {
+    "entry_id": "WL-0261",
+    "entry_type": "individual",
+    "name": "Khairul bin Ismail",
+    "aliases": [
+      "Khairul Ismail"
+    ],
+    "id_number": "660817-10-5241",
+    "registration_no": null,
+    "date_of_birth": "1966-08-17",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2022-10-01"
+  },
+  {
+    "entry_id": "WL-0264",
+    "entry_type": "entity",
+    "name": "Kencana Cemerlang Holdings Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201901844007 (868093-T)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2023-03-01"
+  },
+  {
+    "entry_id": "WL-0265",
+    "entry_type": "individual",
+    "name": "Priya a/l Nair",
+    "aliases": [
+      "Priya"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1987-04-04",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2019-06-01"
+  },
+  {
+    "entry_id": "WL-0266",
+    "entry_type": "individual",
+    "name": "Liyana binti Hassan",
+    "aliases": [
+      "Liyana Hassan"
+    ],
+    "id_number": "940203-14-6472",
+    "registration_no": null,
+    "date_of_birth": "1994-02-03",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2020-03-01"
+  },
+  {
+    "entry_id": "WL-0267",
+    "entry_type": "entity",
+    "name": "Setia Cemerlang Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202201813145 (1342491-K)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2021-07-01"
+  },
+  {
+    "entry_id": "WL-0269",
+    "entry_type": "individual",
+    "name": "Hakim bin Salleh",
+    "aliases": [
+      "Hakim Salleh"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1977-09-10",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2023-03-01"
+  },
+  {
+    "entry_id": "WL-0270",
+    "entry_type": "individual",
+    "name": "Goh Kok Wai",
+    "aliases": [],
+    "id_number": "651019-14-6278",
+    "registration_no": null,
+    "date_of_birth": "1965-10-19",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2019-01-01"
+  },
+  {
+    "entry_id": "WL-0271",
+    "entry_type": "individual",
+    "name": "Kavitha a/l Arumugam",
+    "aliases": [
+      "Kavitha"
+    ],
+    "id_number": "681014-01-6019",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2023-08-01"
+  },
+  {
+    "entry_id": "WL-0272",
+    "entry_type": "individual",
+    "name": "Anand a/l Nair",
+    "aliases": [
+      "Anand"
+    ],
+    "id_number": "840223-08-5851",
+    "registration_no": null,
+    "date_of_birth": "1984-02-23",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2021-06-01"
+  },
+  {
+    "entry_id": "WL-0273",
+    "entry_type": "entity",
+    "name": "Gemilang Mutiara Holdings Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202001237118 (1188539-T)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2024-04-01"
+  },
+  {
+    "entry_id": "WL-0274",
+    "entry_type": "individual",
+    "name": "Nazri bin Hassan",
+    "aliases": [
+      "Nazri Hassan"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2021-06-01"
+  },
+  {
+    "entry_id": "WL-0276",
+    "entry_type": "entity",
+    "name": "Kencana Perdana Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301423528 (1321530-A)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2026-04-01"
+  },
+  {
+    "entry_id": "WL-0277",
+    "entry_type": "individual",
+    "name": "Hafiz bin Daud",
+    "aliases": [
+      "Hafiz Daud"
+    ],
+    "id_number": "861027-08-5585",
+    "registration_no": null,
+    "date_of_birth": "1986-10-27",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2021-05-01"
+  },
+  {
+    "entry_id": "WL-0279",
+    "entry_type": "individual",
+    "name": "Lau Chin Wah",
+    "aliases": [],
+    "id_number": "900503-08-6565",
+    "registration_no": null,
+    "date_of_birth": "1990-05-03",
+    "list": "Sanctions",
+    "reason": "Listed for financing an unlawful organisation (synthetic list).",
+    "listed_on": "2020-03-01"
+  },
+  {
+    "entry_id": "WL-0280",
+    "entry_type": "entity",
+    "name": "Utama Gemilang Holdings Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201901891638 (951275-D)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2019-01-01"
+  },
+  {
+    "entry_id": "WL-0281",
+    "entry_type": "individual",
+    "name": "Yeoh Kok Wai",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1984-03-20",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2021-07-01"
+  },
+  {
+    "entry_id": "WL-0282",
+    "entry_type": "entity",
+    "name": "Mutiara Jaya Logistics Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201801631958 (1334473-T)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2026-01-01"
+  },
+  {
+    "entry_id": "WL-0285",
+    "entry_type": "individual",
+    "name": "Ravi a/l Arumugam",
+    "aliases": [
+      "Ravi"
+    ],
+    "id_number": "581016-14-6476",
+    "registration_no": null,
+    "date_of_birth": "1958-10-16",
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2022-01-01"
+  },
+  {
+    "entry_id": "WL-0286",
+    "entry_type": "individual",
+    "name": "Lau Ah Kow",
+    "aliases": [],
+    "id_number": "830614-14-5417",
+    "registration_no": null,
+    "date_of_birth": "1983-06-14",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2019-12-01"
+  },
+  {
+    "entry_id": "WL-0287",
+    "entry_type": "individual",
+    "name": "Hakim bin Talib",
+    "aliases": [
+      "Hakim Talib"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1988-07-11",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2024-11-01"
+  },
+  {
+    "entry_id": "WL-0288",
+    "entry_type": "entity",
+    "name": "Mutiara Setia Trading Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202301301603 (1058494-H)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2022-05-01"
+  },
+  {
+    "entry_id": "WL-0290",
+    "entry_type": "individual",
+    "name": "Ridzuan bin Daud",
+    "aliases": [
+      "Ridzuan Daud"
+    ],
+    "id_number": "621022-08-6676",
+    "registration_no": null,
+    "date_of_birth": "1962-10-22",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2019-05-01"
+  },
+  {
+    "entry_id": "WL-0291",
+    "entry_type": "entity",
+    "name": "Cemerlang Gemilang Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201601883641 (1302351-D)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2023-03-01"
+  },
+  {
+    "entry_id": "WL-0292",
+    "entry_type": "individual",
+    "name": "Lau Kian Hock",
+    "aliases": [],
+    "id_number": "581117-05-5107",
+    "registration_no": null,
+    "date_of_birth": "1958-11-17",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2020-11-01"
+  },
+  {
+    "entry_id": "WL-0293",
+    "entry_type": "entity",
+    "name": "Bintang Perdana Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202101784607 (1298807-P)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2023-06-01"
+  },
+  {
+    "entry_id": "WL-0294",
+    "entry_type": "individual",
+    "name": "Zulkifli bin Latif",
+    "aliases": [
+      "Zulkifli Latif"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2021-01-01"
+  },
+  {
+    "entry_id": "WL-0295",
+    "entry_type": "entity",
+    "name": "Utama Kencana Enterprise Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201701139286 (809717-H)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2024-05-01"
+  },
+  {
+    "entry_id": "WL-0296",
+    "entry_type": "individual",
+    "name": "Khoo Jun Hao",
+    "aliases": [],
+    "id_number": "630915-01-5677",
+    "registration_no": null,
+    "date_of_birth": "1963-09-15",
+    "list": "Regulatory Alert",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2021-01-01"
+  },
+  {
+    "entry_id": "WL-0297",
+    "entry_type": "individual",
+    "name": "Ravi a/l Pillai",
+    "aliases": [
+      "Ravi"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1994-11-13",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2020-03-01"
+  },
+  {
+    "entry_id": "WL-0298",
+    "entry_type": "entity",
+    "name": "Kencana Gemilang Capital Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "200801373453 (1202206-D)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2024-05-01"
+  },
+  {
+    "entry_id": "WL-0299",
+    "entry_type": "individual",
+    "name": "Koh Chin Wah",
+    "aliases": [],
+    "id_number": "700122-07-5327",
+    "registration_no": null,
+    "date_of_birth": "1970-01-22",
+    "list": "Sanctions",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2020-11-01"
+  },
+  {
+    "entry_id": "WL-0300",
+    "entry_type": "entity",
+    "name": "Jaya Gemilang Logistics Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201501329772 (940057-P)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2024-07-01"
+  },
+  {
+    "entry_id": "WL-0303",
+    "entry_type": "individual",
+    "name": "Goh Pei Shan",
+    "aliases": [],
+    "id_number": "620127-10-5414",
+    "registration_no": null,
+    "date_of_birth": "1962-01-27",
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2024-09-01"
+  },
+  {
+    "entry_id": "WL-0304",
+    "entry_type": "individual",
+    "name": "Soo Jun Hao",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1960-09-15",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2026-10-01"
+  },
+  {
+    "entry_id": "WL-0308",
+    "entry_type": "entity",
+    "name": "Cemerlang Kencana Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201701528728 (988724-X)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2024-07-01"
+  },
+  {
+    "entry_id": "WL-0309",
+    "entry_type": "individual",
+    "name": "Anand a/l Rajan",
+    "aliases": [
+      "Anand"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1960-11-22",
+    "list": "Regulatory Alert",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2021-09-01"
+  },
+  {
+    "entry_id": "WL-0310",
+    "entry_type": "individual",
+    "name": "Nazri bin Ismail",
+    "aliases": [
+      "Nazri Ismail"
+    ],
+    "id_number": "560515-10-5868",
+    "registration_no": null,
+    "date_of_birth": "1956-05-15",
+    "list": "Internal Blacklist",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2026-06-01"
+  },
+  {
+    "entry_id": "WL-0312",
+    "entry_type": "entity",
+    "name": "Utama Indah Resources Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201501316092 (870559-B)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2026-10-01"
+  },
+  {
+    "entry_id": "WL-0315",
+    "entry_type": "entity",
+    "name": "Bintang Wawasan Credit Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201701345536 (1404095-K)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Named in a public alert for an unlicensed payment scheme.",
+    "listed_on": "2022-05-01"
+  },
+  {
+    "entry_id": "WL-0316",
+    "entry_type": "entity",
+    "name": "Setia Perdana Capital Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "202101415098 (1088519-A)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Front company in an invoice financing fraud.",
+    "listed_on": "2025-09-01"
+  },
+  {
+    "entry_id": "WL-0317",
+    "entry_type": "individual",
+    "name": "Anand a/l Velu",
+    "aliases": [
+      "Anand"
+    ],
+    "id_number": "751214-07-5770",
+    "registration_no": null,
+    "date_of_birth": "1975-12-14",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2022-04-01"
+  },
+  {
+    "entry_id": "WL-0318",
+    "entry_type": "individual",
+    "name": "Yeoh Ah Kow",
+    "aliases": [],
+    "id_number": "900714-05-5795",
+    "registration_no": null,
+    "date_of_birth": "1990-07-14",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2020-08-01"
+  },
+  {
+    "entry_id": "WL-0319",
+    "entry_type": "entity",
+    "name": "Cemerlang Perdana Capital Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "200901381502 (1195489-V)",
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2020-04-01"
+  },
+  {
+    "entry_id": "WL-0320",
+    "entry_type": "entity",
+    "name": "Indah Mutiara Credit Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201401602681 (1019036-K)",
+    "date_of_birth": null,
+    "list": "Regulatory Alert",
+    "reason": "Operated an unlicensed deposit-taking scheme.",
+    "listed_on": "2022-04-01"
+  },
+  {
+    "entry_id": "WL-0321",
+    "entry_type": "entity",
+    "name": "Cemerlang Mutiara Solutions Sdn Bhd",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": "201501829417 (1433760-W)",
+    "date_of_birth": null,
+    "list": "Internal Blacklist",
+    "reason": "Shell company used to layer illicit funds.",
+    "listed_on": "2022-09-01"
+  },
+  {
+    "entry_id": "WL-0323",
+    "entry_type": "individual",
+    "name": "Iskandar bin Jaafar",
+    "aliases": [
+      "Iskandar Jaafar"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1986-08-04",
+    "list": "Regulatory Alert",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2024-06-01"
+  },
+  {
+    "entry_id": "WL-0325",
+    "entry_type": "individual",
+    "name": "Soo Pei Shan",
+    "aliases": [],
+    "id_number": "810505-05-5777",
+    "registration_no": null,
+    "date_of_birth": "1981-05-05",
+    "list": "Internal Blacklist",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2024-05-01"
+  },
+  {
+    "entry_id": "WL-0327",
+    "entry_type": "individual",
+    "name": "Teh Mei Fong",
+    "aliases": [],
+    "id_number": "631218-10-6314",
+    "registration_no": null,
+    "date_of_birth": null,
+    "list": "Sanctions",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2020-11-01"
+  },
+  {
+    "entry_id": "WL-0329",
+    "entry_type": "individual",
+    "name": "Amirul bin Jaafar",
+    "aliases": [
+      "Amirul Jaafar"
+    ],
+    "id_number": "840602-14-6912",
+    "registration_no": null,
+    "date_of_birth": "1984-06-02",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2019-01-01"
+  },
+  {
+    "entry_id": "WL-0330",
+    "entry_type": "individual",
+    "name": "Ng Kok Wai",
+    "aliases": [],
+    "id_number": "720910-14-6380",
+    "registration_no": null,
+    "date_of_birth": "1972-09-10",
+    "list": "Internal Blacklist",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2020-09-01"
+  },
+  {
+    "entry_id": "WL-0331",
+    "entry_type": "individual",
+    "name": "Suraya binti Daud",
+    "aliases": [
+      "Suraya Daud"
+    ],
+    "id_number": "770526-07-6964",
+    "registration_no": null,
+    "date_of_birth": "1977-05-26",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2022-05-01"
+  },
+  {
+    "entry_id": "WL-0332",
+    "entry_type": "individual",
+    "name": "Suresh a/l Krishnan",
+    "aliases": [
+      "Suresh"
+    ],
+    "id_number": "800713-01-6304",
+    "registration_no": null,
+    "date_of_birth": "1980-07-13",
+    "list": "Internal Blacklist",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2026-07-01"
+  },
+  {
+    "entry_id": "WL-0333",
+    "entry_type": "individual",
+    "name": "Khairul bin Jaafar",
+    "aliases": [
+      "Khairul Jaafar"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1957-04-07",
+    "list": "Sanctions",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2023-01-01"
+  },
+  {
+    "entry_id": "WL-0335",
+    "entry_type": "individual",
+    "name": "Hakim bin Ismail",
+    "aliases": [
+      "Hakim Ismail"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1968-10-05",
+    "list": "Regulatory Alert",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2023-03-01"
+  },
+  {
+    "entry_id": "WL-0336",
+    "entry_type": "individual",
+    "name": "Ho Kok Wai",
+    "aliases": [],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1976-07-25",
+    "list": "Sanctions",
+    "reason": "Defaulted on a facility with falsified documents.",
+    "listed_on": "2024-01-01"
+  },
+  {
+    "entry_id": "WL-0337",
+    "entry_type": "individual",
+    "name": "Zulkifli bin Mokhtar",
+    "aliases": [
+      "Zulkifli Mokhtar"
+    ],
+    "id_number": "931020-07-5060",
+    "registration_no": null,
+    "date_of_birth": "1993-10-20",
+    "list": "Regulatory Alert",
+    "reason": "Linked to money mule account networks.",
+    "listed_on": "2022-06-01"
+  },
+  {
+    "entry_id": "WL-0339",
+    "entry_type": "individual",
+    "name": "Rozita binti Daud",
+    "aliases": [
+      "Rozita Daud"
+    ],
+    "id_number": "701203-05-5778",
+    "registration_no": null,
+    "date_of_birth": "1970-12-03",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2025-06-01"
+  },
+  {
+    "entry_id": "WL-0341",
+    "entry_type": "individual",
+    "name": "Shahrul bin Yaakob",
+    "aliases": [
+      "Shahrul Yaakob"
+    ],
+    "id_number": "660715-10-5835",
+    "registration_no": null,
+    "date_of_birth": "1966-07-15",
+    "list": "Internal Blacklist",
+    "reason": "Convicted of cheating involving business loans.",
+    "listed_on": "2020-10-01"
+  },
+  {
+    "entry_id": "WL-0342",
+    "entry_type": "individual",
+    "name": "Nurul binti Ismail",
+    "aliases": [
+      "Nurul Ismail"
+    ],
+    "id_number": null,
+    "registration_no": null,
+    "date_of_birth": "1973-07-13",
+    "list": "Sanctions",
+    "reason": "Named in a public alert for unlicensed moneylending.",
+    "listed_on": "2021-11-01"
+  }
+]
