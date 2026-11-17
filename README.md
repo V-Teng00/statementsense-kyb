@@ -4,6 +4,40 @@ An API that reads a business's bank-statement PDFs (one `.zip`), extracts the pe
 
 Design: [SPEC.md](SPEC.md) · Results: [EVALS.md](EVALS.md) · AI tools: [AI_USAGE.md](AI_USAGE.md)
 
+## Test URL
+
+`https://<your-deployed-url>` · Swagger: `/docs` · Review screen: `/review` · Health: `/health`
+
+## LangGraph flow
+
+```
+            ┌────────┐   ┌─────────┐   ┌───────────┐   ┌─────────────────┐
+ ZIP ──────►│ ingest │──►│ extract │──►│ summarize │──►│ resolve_company │
+            └────────┘   └─────────┘   └───────────┘   └────────┬────────┘
+             safe unzip   PDF→fields    grand totals            │
+                          (code; OCR)   holder check   no company found
+                                                                │──────────────┐
+                                                                ▼              │
+                                                        ┌───────────┐          │
+                                                        │ prescreen │          │
+                                                        └─────┬─────┘          │
+                                         exact ID / reg → HIT │ (code)         │
+                                                              ▼                │
+                                     ┌──────────┐      ┌───────────┐           │
+                                     │  tools   │◄────►│   agent   │ (LLM)     │
+                                     └──────────┘      └─────┬─────┘           │
+                  lookup_company, lookup_person,             │ submit_findings │
+                  search_watchlist, submit_findings          ▼                 │
+                                                       ┌──────────┐            │
+                                                       │  decide  │◄───────────┘
+                                                       └────┬─────┘
+                                  validate findings, refute, │ (code)
+                                  escalate, decide_verdict   ▼
+                                                  JSON + review_status: PENDING
+```
+
+Code decides wherever there is proof (identifiers, dates, arithmetic). The LLM only judges whether differently written names are the same party, and code validates every answer it gives.
+
 ## Run locally
 
 ```bash
@@ -38,14 +72,14 @@ curl -X POST http://localhost:8000/data/watchlist -H "Content-Type: application/
 
 ## Switch LLM
 
-`.env`: `LLM_PROVIDER=anthropic` (needs `ANTHROPIC_API_KEY`) or `LLM_PROVIDER=gemini` (needs `GOOGLE_API_KEY`). Models are set with `ANTHROPIC_MODEL` / `GEMINI_MODEL`.
+`.env`: `LLM_PROVIDER=anthropic` (needs `ANTHROPIC_API_KEY`) or `LLM_PROVIDER=gemini` (needs `GOOGLE_API_KEY`). Models are set with `ANTHROPIC_MODEL` (default `claude-haiku-4-5`) / `GEMINI_MODEL` (default `gemini-3.5-flash`). `LLM_TEMPERATURE` is optional and only sent when set (some newer models reject it). The live deployment uses Claude; the Gemini free tier is rate-limited (see EVALS.md).
 
 ## Tests and evals
 
 ```bash
-pytest -q                                  # 38 tests, no API key needed
+pytest -q                                  # 39 tests, no API key needed
 python -m eval.run_eval                    # real LLM
-python -m eval.run_eval --sleep 30          # Gemini free tier
+python -m eval.run_eval --sleep 60          # Gemini free tier
 ```
 
 ## Deploy (Cloud Run)

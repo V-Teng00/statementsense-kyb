@@ -48,6 +48,13 @@ ingest ─► extract ─► summarize ─► resolve_company ─┬─► presc
 
 Loop guard: max `AGENT_MAX_STEPS` LLM turns. Coverage check in code: every subject must have had `search_watchlist` called with its `subject_id`. If any is missing, the agent gets one reminder. If still missing, the verdict is forced to at least `REVIEW`.
 
+### Validating agent findings (added after the first real eval)
+
+`decide` never takes the agent's findings as given:
+- Unknown subject or entry IDs are rejected.
+- A finding whose subject type differs from the entry type (e.g. a company matched to an individual entry) is rejected and logged as `finding_rejected`. Found in the real Claude run on C10.
+- Safety net: a search candidate with name score ≥ 90 and no conflicting identifier that the agent did not validly assess is escalated as `possible_match` by code and logged as `finding_escalated`.
+
 ## 4. Rules vs LLM judgement
 
 | Decision | Who | Rule |
@@ -95,7 +102,7 @@ The LLM can never produce HIT, and it can never clear a code HIT.
 
 ## 7. LLM providers
 
-`LLM_PROVIDER=anthropic|gemini|openai` in `.env`, with a model per provider. Built with LangChain chat models and `bind_tools` / `with_structured_output`. Prices per 1M tokens are configurable (`PRICES_JSON`) for cost logging.
+`LLM_PROVIDER=anthropic|gemini|openai` in `.env`, with a model per provider. Defaults: `claude-haiku-4-5`, `gemini-3.5-flash` (`gemini-2.5-flash` is closed to new keys). Built with LangChain chat models and `bind_tools` / `with_structured_output`. `temperature` is sent only when `LLM_TEMPERATURE` is set, because some newer models reject it. Prices per 1M tokens are configurable (`PRICES_JSON`) for cost logging. The live deployment uses Claude; the Gemini free tier was too rate-limited to run reliably (EVALS.md).
 
 ## 8. Eval plan
 
@@ -111,3 +118,5 @@ The LLM can never produce HIT, and it can never clear a code HIT.
 - Storage is SQLite. On Cloud Run that is ephemeral; production would use Postgres.
 - Resigned officers are not screened. This is a policy choice to confirm with compliance; it can be switched with `SCREEN_RESIGNED_OFFICERS=true`.
 - No authentication on the API (out of scope for a take-home; production would add it).
+- Data sent to the LLM at runtime: names and DOBs, ID numbers masked, never transaction text. Gemini's free tier may use prompts for product improvement, which is acceptable only because the data is synthetic. Production would use a paid or enterprise tier where data isn't used for training, with a data-processing agreement.
+- No automatic provider fallback. If the configured LLM is down, screening degrades safely to REVIEW. Production would retry on a second provider and record the fallback in the audit log.

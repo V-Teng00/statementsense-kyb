@@ -2,7 +2,7 @@
 
 ```bash
 python -m eval.run_eval                  # real LLM from .env
-python -m eval.run_eval --sleep 30        # Gemini free tier (rate limits)
+python -m eval.run_eval --sleep 60        # Gemini free tier (rate limits)
 python -m eval.run_eval --fake           # scripted fake LLM: pipeline check, no key needed
 ```
 
@@ -30,7 +30,7 @@ The LLM header fallback was never triggered on this pack; every field came from 
 | Run | Verdict accuracy | Tokens in/out | Cost |
 |---|---|---|---|
 | Claude (`claude-haiku-4-5`) | **10 / 10** (22/22 files) | 70,118 / 9,249 | $0.1164 total (~$0.012 per run, 6–17 s per run) |
-| Gemini (`gemini-3.5-flash`, free tier) | _fill in after `LLM_PROVIDER=gemini python -m eval.run_eval --sleep 30`_ | | |
+| Gemini (free tier) | Not measurable: rate-limited. On 16 Nov, `gemini-3.5-flash` screened C01–C03 correctly before hitting the quota; on 17 Nov a full run got only 3,513 input tokens through before every agent call was rate-limited | 3,513 / 700 | $0 |
 | Fake scripted LLM (pipeline check only) | 10 / 10 | n/a | $0 |
 
 | Case | Expected | Trap in the data | What decides it |
@@ -81,6 +81,18 @@ Re-run after the fix: 10/10, and C10 evidence now cites P018 + WL-0058. Model ou
 ### 4. Setup issue found by the eval: `temperature` rejected
 
 The configured Claude model rejected the `temperature` parameter (HTTP 400), so every agent call failed. The system still degraded safely: hard HITs came from code (C02, C03, C08, C09), and everything else became REVIEW, never CLEAR (7/10 on that run). `temperature` is now sent only when `LLM_TEMPERATURE` is set.
+
+### 5. Gemini free tier: availability, not accuracy, was the problem
+
+Four failures, all on the provider's side:
+- `gemini-2.5-flash` is listed by the API but returns ModelNotFound for new keys.
+- `gemini-3.5-flash` screened C01–C03 correctly (16 Nov), then hit `429 RESOURCE_EXHAUSTED`.
+- `gemini-3.8-flash` returned `504 DEADLINE_EXCEEDED`, then `503 UNAVAILABLE` ("high demand").
+- A full `gemini-3.5-flash` re-run (17 Nov) was rate-limited on every agent call.
+
+The safe failure held on every run: HITs still came from code (C02, C03, C08, C09), and every case the agent could not screen became REVIEW, never CLEAR. The "7/10" those runs report is **not** Gemini accuracy: C05, C06 and C10 match only because the fallback happens to equal the expected verdict.
+
+Production lesson: do not depend on one free-tier model. I would add automatic provider fallback (Gemini fails → retry on Claude), recorded in the audit log.
 
 ## Robustness tests (pytest)
 
