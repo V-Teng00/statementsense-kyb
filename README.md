@@ -6,7 +6,7 @@ Design: [SPEC.md](SPEC.md) · Results: [EVALS.md](EVALS.md) · AI tools: [AI_USA
 
 ## Test URL
 
-`https://<your-deployed-url>` · Swagger: `/docs` · Review screen: `/review` · Health: `/health`
+`https://statementsense-kyb-791106801325.us-central1.run.app` · Swagger: `/docs` · Review screen: `/review` · Health: `/health`
 
 ## LangGraph flow
 

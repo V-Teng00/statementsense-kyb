@@ -129,7 +129,9 @@ def decide_verdict(company_id: Optional[str], subjects: List[Subject], hard_hits
             claim = f"{'/'.join(s.roles)} {s.name} matches watchlist entry {e['name']} ({e['list']}) on exact {what}"
             evidence.append({"claim": claim, "sources": [h.subject_id, h.entry_id]})
             parts.append(f"{s.roles[0]} {s.name} has an exact {what} match on the {e['list']} ({e['reason'].rstrip('.')})")
-        return Decision("HIT", "; ".join(parts) + ".", evidence + _review_evidence(findings, by_id, store))
+        hit_pairs = {(h.subject_id, h.entry_id) for h in hard_hits}
+        others = [f for f in findings if (f["subject_id"], f["entry_id"]) not in hit_pairs]
+        return Decision("HIT", "; ".join(parts) + ".", evidence + _review_evidence(others, by_id, store))
 
     review_ev = _review_evidence(findings, by_id, store)
     if review_ev:
