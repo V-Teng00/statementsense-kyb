@@ -61,6 +61,8 @@ class ReviewRequest(BaseModel):
     def _check(self):
         if self.decision == "override" and not self.final_verdict:
             raise ValueError("final_verdict is required when decision is 'override'")
+        if self.decision == "accept" and self.final_verdict:
+            raise ValueError("final_verdict must be empty when decision is 'accept' (the recommended verdict is kept)")
         return self
 
 

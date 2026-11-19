@@ -70,6 +70,9 @@ def review(run_id: str, body: ReviewRequest):
         raise HTTPException(404, "run not found")
     recommended = r["response"]["screening"]["verdict"]
     final = recommended if body.decision == "accept" else body.final_verdict
+    if body.decision == "accept" and recommended == "REVIEW":
+        raise HTTPException(422, "A REVIEW recommendation must be resolved: use decision='override' "
+                                 "with final_verdict CLEAR or HIT")
     if body.decision == "override" and final == recommended:
         raise HTTPException(422, "override must change the verdict; use decision='accept' instead")
     status = run_store.add_review(run_id, body.reviewer, body.decision, recommended, final, body.reason)
